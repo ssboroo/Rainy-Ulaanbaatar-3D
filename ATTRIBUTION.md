@@ -27,3 +27,12 @@ Tile N47 E106 SHA-256 b057f2295a2efc4aa719bda792fc1cac41670c8e9036f7da62fddff426
 The ODbL declaration above applies to the OSM database, not the independently sourced terrain.
 
 Procedural Building Grammar (FZI Forschungszentrum Informatik) and MOSAIQ OSM VR (Tobias Herbst, Technical University of Munich) were called as external Apache-2.0 tools. No third-party addon code is bundled with these exports. The audit used Overture Maps Foundation buildings, release 2026-12-16.0, separately from the model. The audit file remains local.
+
+## Central 03 landscape
+
+Generated with [ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) v2.30.0,
+Copyright (c) 2026 SamG-Coder and contributors. Keep TREE-LICENSE.md with the trees.
+Rainy simplifies stems and clusters the leaf positions into low-poly crowns.
+Species and lighting choices are for visualization.
+The surface maps were generated with the unmodified [MapSynth CLI](https://github.com/xirtus/Mapsynth/tree/8b407c5f54c63415d3c180255ff3d35b8b10f9b9)
+(MPL-2.0), using asphalt_01, cobblestone_square and grass_ground. No MapSynth executable or source is bundled.
