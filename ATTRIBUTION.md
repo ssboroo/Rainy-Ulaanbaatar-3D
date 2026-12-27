@@ -16,3 +16,14 @@ Keep this credit and the data with redistributions. Display the map credit with 
 Do not impose exclusive rights or further restrictions on ODbL data. Database rights may also
 apply to extractable map data in the scene files. No exclusive buyer license is included.
 No satellite imagery, Google models, third-party textures or OpenCities binaries are bundled.
+
+## Central 02 additions
+
+Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+The filtered elevation grid has separate Copernicus terms. Keep the attribution with the terrain and public images.
+[Copernicus DEM data and licence](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM).
+Tile N47 E106 SHA-256 b057f2295a2efc4aa719bda792fc1cac41670c8e9036f7da62fddff426407a61.
+The ODbL declaration above applies to the OSM database, not the independently sourced terrain.
+
+Procedural Building Grammar (FZI Forschungszentrum Informatik) and MOSAIQ OSM VR (Tobias Herbst, Technical University of Munich) were called as external Apache-2.0 tools. No third-party addon code is bundled with these exports. The audit used Overture Maps Foundation buildings, release 2026-12-16.0, separately from the model. The audit file remains local.

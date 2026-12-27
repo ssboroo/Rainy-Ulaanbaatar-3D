@@ -7,3 +7,13 @@
 *.zip
 *.png
 __pycache__/
+
+node_modules/
+!package.json
+*.tif
+*.geojson
+*.parquet
+*.csv
+*.txt
+!requirements.txt
+.venv/

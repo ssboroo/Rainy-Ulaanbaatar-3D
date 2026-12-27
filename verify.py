@@ -11,10 +11,14 @@ def check(filename):
     doc=json.loads(raw[20:20+n])
     length,tag=struct.unpack_from('<I4s',raw,20+n)
     assert tag==b'BIN\0' and length+28+n==len(raw)
-    assert all(v.get('byteOffset',0)+v['byteLength']<=length for v in doc['bufferViews'])
+    assert all(v.get('byteOffset',0)+v['byteLength']<=doc['buffers'][v['buffer']]['byteLength'] for v in doc['bufferViews'])
     objects=[node['extras'] for node in doc['nodes'] if 'osm_id' in node.get('extras',{})]
     assert collections.Counter(o['osm_id'] for o in objects)==collections.Counter(r['id'] for r in buildings)
     tris=sum(doc['accessors'][p['indices']]['count']//3 for m in doc['meshes'] for p in m['primitives'])
     print(filename,len(objects),'building meshes,',tris,'triangles,',size,'bytes')
     return tris
-assert check('Central.glb')>check('Lite.glb')>0
+full=check('Central.glb')
+assert full>check('Lite.glb')>0
+if Path('Stream.glb').exists() and Path('.cache/check.glb').exists():
+    decoded=check('.cache/check.glb')
+    assert decoded==check('Stream.glb') and 0.99*full<=decoded<=full
