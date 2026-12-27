@@ -1,7 +1,8 @@
 """Write analytic tangents for the three planar XY-projected PBR materials only."""
 import json,struct,math
 from pathlib import Path
-file=Path('Central.glb')
+import sys
+file=Path(sys.argv[1] if len(sys.argv)>1 else 'Central.glb')
 raw=file.read_bytes()
 n=struct.unpack_from('<I',raw,12)[0]
 doc=json.loads(raw[20:20+n])

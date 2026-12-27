@@ -4,3 +4,4 @@ mapbox-earcut==2.1.0
 dem-stitcher==3.2.0
 overturemaps==2.2.0
 scipy>=1.13
+osmium==4.4.0

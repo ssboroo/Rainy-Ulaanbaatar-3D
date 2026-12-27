@@ -36,3 +36,11 @@ Rainy simplifies stems and clusters the leaf positions into low-poly crowns.
 Species and lighting choices are for visualization.
 The surface maps were generated with the unmodified [MapSynth CLI](https://github.com/xirtus/Mapsynth/tree/8b407c5f54c63415d3c180255ff3d35b8b10f9b9)
 (MPL-2.0), using asphalt_01, cobblestone_square and grass_ground. No MapSynth executable or source is bundled.
+
+## Metro 04
+
+Data under data/*.jsonl: © OpenStreetMap contributors, ODbL 1.0, same Mongolia extract as Central 01.
+Each record contains [feature type, OSM way number, local coordinates in metres, parameters].
+The additional terrain.json uses the same modified Copernicus WorldDEM-30 source as Central 02.
+The central JSON preserves its original building records. Seven landmark design overrides are
+documented in METRO.md and city_landmarks.py. Map data and elevations have separate source terms.
