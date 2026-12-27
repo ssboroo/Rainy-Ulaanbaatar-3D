@@ -1,0 +1,9 @@
+.cache/
+*.json
+*.gpkg
+*.blend*
+*.glb
+*.pbf
+*.zip
+*.png
+__pycache__/
