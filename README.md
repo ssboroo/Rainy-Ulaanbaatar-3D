@@ -1,3 +1,17 @@
+# Rainy Ulaanbaatar 3D · Capital 05
+
+![Capital urban area](capital05.jpg)
+
+**9 districts • 4,735.55 km²** based on the December 2026 OSM extract. The municipality
+includes detached areas. The original detailed Metro 04 core sits inside a lighter outer model
+with a 100 m terrain grid. The full scene can also be loaded in ten geometry groups.
+
+[Монгол заавар, хамрах хүрээ, өгөгдлийн хязгаарлалт](CAPITAL.md) · [Credits](ATTRIBUTION.md)
+
+Build Metro 04 first, then run `bash capital.sh` or `bash capital.sh --snapshot` with the
+packaged data. This writes Blender, GLB and separate component archives.
+The public repository contains source and preview, not the commercial downloads.
+
 # Rainy Ulaanbaatar 3D · Metro 04
 
 **10 × 10 km** • 25 GLB tiles • Blender 4.3.2 • 1 unit = 1 metre

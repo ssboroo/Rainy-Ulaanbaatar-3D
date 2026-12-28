@@ -44,3 +44,10 @@ Each record contains [feature type, OSM way number, local coordinates in metres,
 The additional terrain.json uses the same modified Copernicus WorldDEM-30 source as Central 02.
 The central JSON preserves its original building records. Seven landmark design overrides are
 documented in METRO.md and city_landmarks.py. Map data and elevations have separate source terms.
+
+## Capital 05
+
+Outer district data © OpenStreetMap contributors, ODbL 1.0. Mongolia PBF via Geofabrik, same snapshot and SHA-256 as above. OSM relation 270090 and nine administrative subdivisions.
+Additional elevation tiles N47 E107, N47 E108, N48 E106, N48 E107 plus the existing N47 E106.
+Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+The independent DEM layers keep their source terms. The map layers keep their ODbL terms.

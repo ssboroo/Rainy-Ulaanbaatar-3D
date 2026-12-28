@@ -35,7 +35,7 @@ def glb(tile,meshes):
     doc['buffers']=[dict(byteLength=len(binary))]
     h=json.dumps(doc,separators=(',',':')).encode();h+=b' '*(-len(h)%4)
     (root/'tiles'/(tile+'.glb')).write_bytes(struct.pack('<4sIII4s',b'glTF',2,28+len(h)+len(binary),len(h),b'JSON')+h+struct.pack('<I4s',len(binary),b'BIN\0')+binary)
-def bake(path):
+def bake(path, surface=None):
     tile=path.stem
     meshes=collections.defaultdict(lambda:([],[]))
     def face(m,p,idx=None):
@@ -46,10 +46,13 @@ def bake(path):
         v,f=meshes[m];n=len(v);L=len(a);v.extend(a);v.extend(b)
         for k in range(L):
             i=n+k;j=n+(k+1)%L;f.extend([(i,j,j+L),(i,j+L,i+L)])
-    x0,y0=[int(u)*2000-5000 for u in tile]
-    for x in range(x0,x0+2000,50):
-        for y in range(y0,y0+2000,50):
-            face('Earth' if z(x,y)<58 else 'Meadow',[(a,c,z(a,c)) for a,c in [(x,y),(x+50,y),(x+50,y+50),(x,y+50)]])
+    if surface is not None:
+        surface(tile,face)
+    else:
+        x0,y0=[int(u)*2000-5000 for u in tile]
+        for x in range(x0,x0+2000,50):
+            for y in range(y0,y0+2000,50):
+                face('Earth' if z(x,y)<58 else 'Meadow',[(a,c,z(a,c)) for a,c in [(x,y),(x+50,y),(x+50,y+50),(x,y+50)]])
     for line in open(path):
         k,id,p,e=json.loads(line)
         if k=='ger':
